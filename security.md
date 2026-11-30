@@ -25,7 +25,7 @@
 
 <!-- బటన్ 1 -->
 <div align="center">
-  <a href="https://share.google/QBl3ETbJvgNREeM6J">
+  <a href="https://share.google/vQCYtmFIM04AggNJE">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
@@ -218,7 +218,7 @@
 
 <!-- బటన్ 2 -->
 <div align="center">
-  <a href="https://share.google/QBl3ETbJvgNREeM6J">
+  <a href="https://share.google/vQCYtmFIM04AggNJE">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
@@ -338,7 +338,7 @@
 
 <!-- బటన్ 3 -->
 <div align="center">
-  <a href="https://share.google/QBl3ETbJvgNREeM6J">
+  <a href="https://share.google/vQCYtmFIM04AggNJE">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
